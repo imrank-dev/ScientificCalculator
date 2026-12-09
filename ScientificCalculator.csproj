@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ScientificCalculator</AssemblyName>
+    <RootNamespace>ScientificCalculator</RootNamespace>
+    <ApplicationIcon>calculator.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0.0 - Stable Release</InformationalVersion>
+    <Product>Scientific Calculator</Product>
+    <Company>Independent Software Project</Company>
+    <Copyright>Copyright © 2026</Copyright>
+    <Description>Scientific Calculator for Windows, developed using C# and .NET 11 WPF.</Description>
+</PropertyGroup>
+</Project>
